@@ -1,0 +1,68 @@
+.percentage-section {
+    padding: 28px 0;
+    background: linear-gradient(180deg, #032E15 0%, #016630 100%);
+}
+
+.percentage-section .section-title {
+    color: #FFFFFF;
+}
+
+.percentage-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.percentage-item {
+    text-align: center;
+    padding: 2rem;
+    background-color: transparent;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.percentage-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.percentage-number {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 40px;
+    line-height: 100%;
+    text-align: center;
+    color: #FFFFFF;
+    margin-bottom: 0.5rem;
+}
+
+.percentage-label {
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+@media (max-width: 968px) {
+    .percentage-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .percentage-section {
+        padding: 40px 0;
+    }
+
+    .percentage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .percentage-number {
+        font-size: 3rem;
+    }
+}
+
